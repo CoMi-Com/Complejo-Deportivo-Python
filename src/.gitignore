@@ -1,0 +1,29 @@
+# Archivos y Directorios Comunes de Python
+
+# 1. Directorios de Entorno Virtual (¡MUY IMPORTANTE!)
+# Siempre debes ignorar tu entorno virtual para que otros desarrolladores
+# usen sus propios entornos limpios.
+venv/
+.venv/
+
+# 2. Archivos de Caché y Bytecode
+# Archivos .pyc creados por Python para acelerar la carga.
+__pycache__/
+*.pyc
+
+# 3. Archivos del Sistema Operativo
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+
+# 4. Archivos de Configuraciones del IDE (Opcional, pero recomendado)
+# Si usas Visual Studio Code
+.vscode/
+# Si usas PyCharm o IntelliJ
+.idea/
+
+# 5. Archivos de Log y Datos Sensibles (si los usas)
+*.log
+*.sqlite3 
+.env  # Si usas un archivo para variables de entorno (claves, contraseñas)
